@@ -3358,7 +3358,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "critical",
+      "priority": "high",
       "refId": "fcdd509e-d652-4356-830a-8b19185ca61f",
       "source": "OWASP API Security Top 10<&#>OWASPTopTenAPI:2023:API5"
     },
@@ -3392,7 +3392,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "high",
       "refId": null,
       "source": null
     },
@@ -3494,7 +3494,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "medium",
       "refId": null,
       "source": null
     },
@@ -3511,7 +3511,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "high",
       "refId": null,
       "source": null
     },
@@ -3562,7 +3562,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "high",
       "refId": null,
       "source": null
     },
@@ -3579,7 +3579,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -3613,7 +3613,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "high",
+      "priority": "low",
       "refId": "ae099ec4-1233-4d66-a832-7bc9cc2ed441",
       "source": "STRIDE<&#>Repudiation"
     },
@@ -3715,7 +3715,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "high",
+      "priority": "critical",
       "refId": "260cdc33-214a-49cf-89b3-912c14358022",
       "source": "OWASP API Security Top 10<&#>OWASPTopTenAPI:2023:API1"
     },
@@ -3834,7 +3834,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -3885,7 +3885,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "high",
+      "priority": "low",
       "refId": "ae099ec4-1233-4d66-a832-7bc9cc2ed441",
       "source": "STRIDE<&#>Repudiation"
     },
@@ -3919,7 +3919,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "high",
       "refId": null,
       "source": null
     },
@@ -3970,7 +3970,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "high",
       "refId": null,
       "source": null
     },
@@ -4021,7 +4021,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "high",
+      "priority": "critical",
       "refId": "260cdc33-214a-49cf-89b3-912c14358022",
       "source": "OWASP API Security Top 10<&#>OWASPTopTenAPI:2023:API1"
     },
@@ -4038,7 +4038,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "critical",
+      "priority": "high",
       "refId": "fcdd509e-d652-4356-830a-8b19185ca61f",
       "source": "OWASP API Security Top 10<&#>OWASPTopTenAPI:2023:API5"
     },
@@ -4174,7 +4174,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -4259,7 +4259,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "high",
+      "priority": "low",
       "refId": "ae099ec4-1233-4d66-a832-7bc9cc2ed441",
       "source": "STRIDE<&#>Repudiation"
     },
@@ -4310,7 +4310,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "high",
+      "priority": "medium",
       "refId": null,
       "source": null
     },
@@ -4327,7 +4327,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "high",
+      "priority": "critical",
       "refId": null,
       "source": null
     },
@@ -4344,7 +4344,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "high",
       "refId": null,
       "source": null
     },
@@ -4361,7 +4361,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "high",
       "refId": null,
       "source": null
     },
@@ -4378,7 +4378,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "high",
       "refId": null,
       "source": null
     },
@@ -4395,7 +4395,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "high",
       "refId": null,
       "source": null
     },
@@ -4412,7 +4412,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": true,
-      "priority": "critical",
+      "priority": "medium",
       "refId": null,
       "source": null
     },
@@ -4446,7 +4446,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "critical",
+      "priority": "high",
       "refId": "fcdd509e-d652-4356-830a-8b19185ca61f",
       "source": "OWASP API Security Top 10<&#>OWASPTopTenAPI:2023:API5"
     },
@@ -4480,7 +4480,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "high",
+      "priority": "critical",
       "refId": "260cdc33-214a-49cf-89b3-912c14358022",
       "source": "OWASP API Security Top 10<&#>OWASPTopTenAPI:2023:API1"
     },
@@ -4599,7 +4599,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "high",
+      "priority": "low",
       "refId": "ae099ec4-1233-4d66-a832-7bc9cc2ed441",
       "source": "STRIDE<&#>Repudiation"
     },
@@ -4633,7 +4633,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -4752,7 +4752,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -4820,7 +4820,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "high",
+      "priority": "low",
       "refId": "ae099ec4-1233-4d66-a832-7bc9cc2ed441",
       "source": "STRIDE<&#>Repudiation"
     },
@@ -4888,7 +4888,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -4905,7 +4905,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -4922,7 +4922,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -5007,7 +5007,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -5041,7 +5041,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -5075,7 +5075,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
@@ -5228,7 +5228,7 @@
       "attributes": null,
       "tags": [],
       "isCustom": false,
-      "priority": "medium",
+      "priority": "high",
       "refId": "4da2baa4-5ddb-4bf7-98dd-e0713135ebc1",
       "source": "STRIDE<&#>Denial of Service"
     },
